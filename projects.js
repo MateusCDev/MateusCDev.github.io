@@ -1,5 +1,24 @@
 window.PORTFOLIO_PROJECTS = [
   {
+    id: 'infratools-suite', title: 'InfraTools — Suíte Operacional de Telecom (OTDR + OZmap + IA)', category: 'telecom', type: 'Aplicação Operacional', status: 'Demo online', year: '2026',
+    summary: 'Plataforma web integrada em produção para operações de provedores ISP: localização de rompimentos/atenuações via OTDR + OZmap, viabilidade FTTH, inspeções de POPs, inventário de ativos críticos, frota, ETL NetBox e assistente de IA.',
+    challenge: 'Unificar rotinas críticas de engenharia e campo antes dispersas em planilhas e sistemas isolados, reduzindo o tempo de diagnóstico em rompimentos de fibra (MTTR), acelerando consultas de viabilidade e garantindo governança auditável de ativos.',
+    approach: [
+      'Localizador OTDR multi-fabricante (.SOR e PDFs VIAVI, Yokogawa, EXFO, 1625 nm) com extração automática de circuito/DIO/porta e rastreamento ao vivo no OZmap seguindo fusões e curvas reais da rede com mapa de atenuações.',
+      'Módulo de Viabilidade FTTH por coordenadas/endereço com busca de CTOs livres e compartilhamento em 1 clique para Telegram, Google Maps e Waze.',
+      'Gestão completa de Inspeções de POPs, Dashboard de Ativos Críticos, Controle de Frota e ETL automatizado para NetBox com perfis RBAC (Operação × Gestão).',
+      'Assistente de suporte com IA (Cloudflare Workers AI + KV) com aprendizado contínuo pela gestão, arquitetura sem credenciais no frontend e mais de 110 testes automatizados.'
+    ],
+    delivery: 'Demonstração interativa pública 100% sanitizada no GitHub Pages (perfis Gestor e Técnico) e repositório documentado no GitHub.',
+    note: 'A versão pública utiliza dados fictícios e sanitizados, sem expor credenciais, URLs ou informações reais da operação.',
+    tags: ['JavaScript', 'Cloudflare Workers', 'OZmap API', 'NetBox', 'OTDR', 'Leaflet', 'Workers AI'],
+    links: [
+      { label: 'Testar demo interativa', url: 'https://mateuscdev.github.io/infratools-demo/' },
+      { label: 'Ver repositório', url: 'https://github.com/MateusCDev/infratools-demo' }
+    ],
+    visual: 'inspection'
+  },
+  {
     id: 'dashboard-telecom', title: 'Infraestrutura & Operações de Telecom', category: 'bi', type: 'Business Intelligence', status: 'Publicado', year: '2026',
     summary: 'Painel operacional em Looker Studio para consolidar reparos, pendências, ampliações e produtividade em redes de telecomunicações.',
     challenge: 'Reunir indicadores técnicos que estavam distribuídos em acompanhamentos operacionais e dar contexto para priorização de atividades.',
@@ -59,15 +78,5 @@ window.PORTFOLIO_PROJECTS = [
     note: 'Defini a lógica e os requisitos do fluxo. A implementação no notebook contou com assistência de IA.',
     tags: ['Colab','ETL/ELT','NetBox','Automação'],
     links: [{label:'Explorar notebook',url:'https://github.com/MateusCDev/ETL_NETBOX'}], visual:'etl'
-  },
-  {
-    id: 'inspecoes-pops', title: 'Sistema de Inspeções de POPs', category: 'telecom', type: 'Aplicação Operacional', status: 'Em evolução', year: '2026',
-    summary: 'Aplicação para registrar inspeções de pontos de presença, consolidar informações e apoiar relatórios operacionais.',
-    challenge: 'Padronizar registros de inspeção e tornar os acompanhamentos mais consultáveis.',
-    approach: ['Interface web com fluxo de registro e consulta.', 'Integração arquitetada com Google Apps Script, Sheets e Drive.', 'Rotinas de relatórios em PDF, controle de acesso e painel consolidado.'],
-    delivery: 'Código e instruções públicas; o README registra etapas de atualização e homologação do serviço.',
-    note: 'Sem expor URLs operacionais, credenciais ou dados de inspeções reais. A homologação da versão mais recente ainda é indicada no projeto.',
-    tags: ['JavaScript','Apps Script','Sheets','Telecom'],
-    links: [{label:'Ver repositório',url:'https://github.com/MateusCDev/inspecoes-pops'}], visual:'inspection'
   }
 ];
